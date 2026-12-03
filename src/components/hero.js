@@ -26,6 +26,7 @@ export function renderHero() {
             <div class="hero__buttons reveal stagger-4">
               <a href="#/projects" class="btn btn--primary" id="hero-cta-projects">View Projects →</a>
               <a href="#/contact" class="btn btn--outline" id="hero-cta-contact">Contact Me</a>
+              <a href="https://arifathan-analyst.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--outline" id="hero-cta-analyst">Analytics Portfolio ↗</a>
             </div>
           </div>
           <div class="hero__image-wrapper reveal-right stagger-3">
