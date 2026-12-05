@@ -4,6 +4,17 @@
  */
 export const projects = [
   {
+    id: 'its-official-website',
+    title: 'ITS Official Website — Institut Teknologi Sepuluh Nopember',
+    tags: ['QA Website Coordinator', 'Quality Assurance', 'Web Platform', 'UX'],
+    description: 'Quality assurance for the official website of Institut Teknologi Sepuluh Nopember (ITS). As QA Website Coordinator, I coordinated testing across the site’s pages, found and resolved issues to improve the user experience, and kept content and behaviour consistent and reliable.',
+    image: '/images/projects/its-website.jpg',
+    links: {
+      demo: 'https://www.its.ac.id/tentang/',
+    },
+    featured: true,
+  },
+  {
     id: 'hr-analytics-mining',
     title: 'HR Analytics — Mining Site Operations Dashboard & Data Quality Pipeline',
     tags: ['People Analytics', 'Next.js 16', 'PostgreSQL', 'Drizzle ORM', 'Tailwind CSS'],
