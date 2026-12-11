@@ -32,7 +32,7 @@ export function renderHero() {
           <div class="hero__image-wrapper reveal-right stagger-3">
             <div class="hero__image-glow"></div>
             <img 
-              src="/images/portait.png" 
+              src="/images/Professional Lab Assistant Portrait.png" 
               alt="Muhammad Ari Fathan Mahardika — Data & AI Enthusiast" 
               class="hero__image"
               loading="eager"
