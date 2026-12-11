@@ -27,7 +27,7 @@ export function renderFeaturedCard(project) {
       <div class="featured-card__overlay">
         <div class="featured-card__tags">${tagsHTML}</div>
         <h3 class="featured-card__title">${project.title}</h3>
-        <p class="featured-card__desc">${project.description}</p>
+        <p class="featured-card__desc">${project.shortDescription || project.description}</p>
 
       </div>
     </a>
