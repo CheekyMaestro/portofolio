@@ -36,7 +36,7 @@ export function renderAboutPage() {
           </div>
           <div class="reveal-right">
             <img 
-              src="/images/portait2.png" 
+              src="/images/Professional Lab Assistant Portrait.png" 
               alt="Ari Fathan" 
               class="about-split__image"
               loading="lazy"
