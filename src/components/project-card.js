@@ -123,14 +123,14 @@ export function renderAwardSection(award, index) {
 
   return `
     <section class="project-section reveal-scale" id="award-${award.id}">
-      <img
+      ${award.image ? `<img
         src="${award.image}"
         alt="${award.title}"
         class="project-section__bg"
         data-parallax="0.15"
         loading="lazy"
         onerror="this.style.background='linear-gradient(135deg, hsl(220,18%,10%), hsl(220,16%,14%))';"
-      />
+      />` : `<div class="project-section__bg project-section__bg--placeholder" aria-hidden="true"><span>${award.placeholder || ''}</span></div>`}
       <div class="project-section__overlay"></div>
       <div class="project-section__content container">
         <div class="project-section__tags">${tagsHTML}</div>

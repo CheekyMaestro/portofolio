@@ -6,6 +6,14 @@
  * Render the split timeline with images (for Experience page)
  * Central vertical line, cards alternate left/right, images on opposite side
  */
+function renderExpImage(item) {
+  if (item.image) {
+    return `<img src="${item.image}" alt="${item.role}" class="exp-row__image" loading="lazy" />`;
+  }
+  // No photo yet: show the company name as a typographic placeholder.
+  return `<div class="exp-row__image exp-row__image--placeholder" aria-hidden="true"><span>${item.company.split(/[—(]/)[0].trim()}</span></div>`;
+}
+
 export function renderExperienceCards(items) {
   const cardsHTML = items
     .map((item, index) => {
@@ -33,7 +41,7 @@ export function renderExperienceCards(items) {
             </div>
             <div class="exp-row__image-side">
               <div class="exp-row__image-wrapper">
-                <img src="${item.image}" alt="${item.role}" class="exp-row__image" loading="lazy" />
+                ${renderExpImage(item)}
                 <div class="exp-row__image-overlay"></div>
                 <span class="exp-row__image-label">${item.role}</span>
               </div>
@@ -42,7 +50,7 @@ export function renderExperienceCards(items) {
             <!-- Image Left, Card Right -->
             <div class="exp-row__image-side">
               <div class="exp-row__image-wrapper">
-                <img src="${item.image}" alt="${item.role}" class="exp-row__image" loading="lazy" />
+                ${renderExpImage(item)}
                 <div class="exp-row__image-overlay"></div>
                 <span class="exp-row__image-label">${item.role}</span>
               </div>

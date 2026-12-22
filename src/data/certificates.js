@@ -1,5 +1,14 @@
 export const certificates = [
   {
+    id: 'cert-sap-joule-studio',
+    title: 'Introducing Joule Studio',
+    issuer: 'SAP Learning',
+    date: 'Nov 2026',
+    tag: 'Artificial Intelligence',
+    image: '/images/certificates/sap-joule-studio.png',
+    credentialUrl: 'https://badger.learning.sap.com/verify/xupag-kunyv-takif-havin-dymop',
+  },
+  {
     id: 'cert-1',
     title: 'Big Data Analytics Project-Based Internship',
     issuer: 'Kimia Farma x Rakamin Academy',

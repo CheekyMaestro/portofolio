@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Original robot-helmet mark (angular, heroic-robot style); not an official insignia -->
+  <!-- helmet -->
+  <path d="M32 3 L50 11 L54 30 L47 52 L32 61 L17 52 L10 30 L14 11 Z" fill="#c8102e" stroke="#111114" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- crest -->
+  <path d="M32 3 L37 15 L32 21 L27 15 Z" fill="#e9ecf2" stroke="#111114" stroke-width="2" stroke-linejoin="round"/>
+  <!-- ear fins -->
+  <path d="M10 30 L4 18 L13 22 Z M54 30 L60 18 L51 22 Z" fill="#1f4fbf" stroke="#111114" stroke-width="2" stroke-linejoin="round"/>
+  <!-- face plate -->
+  <path d="M20 26 L44 26 L41 50 L32 55 L23 50 Z" fill="#e9ecf2" stroke="#111114" stroke-width="2" stroke-linejoin="round"/>
+  <!-- eyes -->
+  <path d="M21 30 L30 32 L29 36 L22 34 Z M43 30 L34 32 L35 36 L42 34 Z" fill="#38c6ff" stroke="#111114" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- mouth plate -->
+  <path d="M26 42 L38 42 L36 49 L28 49 Z" fill="#8a93a6" stroke="#111114" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M29 44 V48 M32 44 V48 M35 44 V48" stroke="#111114" stroke-width="1.2"/>
+</svg>

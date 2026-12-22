@@ -283,7 +283,6 @@ body {
 .hero__socials a:hover,
 .hero__buttons a:hover { color: var(--accent-hover); }
 .hero__buttons { display: flex; gap: 1.6rem; justify-content: flex-end; flex-wrap: wrap; margin: 0; }
-#hero-cta-analyst { color: var(--accent-hover); }
 
 @media (max-width: 900px) {
   .hero { grid-template-rows: auto auto auto; gap: 1.5rem; padding-top: calc(var(--navbar-height) + 1.5rem); }
@@ -417,8 +416,8 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
-.toolkit__card--data { grid-column: span 2; }
-.toolkit__card--build { grid-column: 1 / -1; }
+.toolkit__card--span-2 { grid-column: span 2; }
+.toolkit__card--span-3 { grid-column: 1 / -1; }
 
 .toolkit__card {
   --mx: 50%;
@@ -485,11 +484,11 @@ body {
 .toolkit__tools {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   gap: 0.75rem;
 }
-.toolkit__card--workflow .toolkit__tools { grid-template-columns: 1fr; }
-.toolkit__card--build .toolkit__tools { grid-template-columns: repeat(5, 1fr); }
+.toolkit__card--span-1 .toolkit__tools { grid-template-columns: repeat(2, 1fr); }
+.toolkit__card--span-3 .toolkit__tools { grid-template-columns: repeat(6, 1fr); }
 
 .tool {
   display: grid;
@@ -525,8 +524,8 @@ body {
 
 @media (max-width: 1000px) {
   .toolkit__grid { grid-template-columns: 1fr; }
-  .toolkit__card--data, .toolkit__card--build { grid-column: auto; }
-  .toolkit__card--build .toolkit__tools { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .toolkit__card--span-2, .toolkit__card--span-3 { grid-column: auto; }
+  .toolkit__card--span-3 .toolkit__tools { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
   .toolkit__intro { grid-template-columns: 1fr; grid-template-areas: "eyebrow" "title" "stats"; }
 }
 
@@ -724,18 +723,149 @@ body {
   .hero__blob { animation: none; }
 }
 
-/* Data card: 3 × 2 grid with Python as the large lead tile */
-.toolkit__card--data .toolkit__tools { grid-template-columns: repeat(3, 1fr); }
-.toolkit__card--data .tool:first-child {
-  grid-row: span 2;
-  align-content: end;
+/* Experience image placeholder (entries without a photo yet) */
+.exp-row__image--placeholder {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  padding: 2rem;
+  text-align: center;
   background:
-    radial-gradient(120% 80% at 0% 0%, hsla(252, 85%, 60%, 0.22), transparent 60%),
-    hsla(40, 20%, 95%, 0.03);
+    radial-gradient(120% 90% at 0% 0%, hsla(252, 85%, 60%, 0.45), transparent 60%),
+    linear-gradient(135deg, hsl(240, 5%, 12%), hsl(252, 30%, 16%));
 }
-.toolkit__card--data .tool:first-child .tool__icon { width: 3.6rem; height: 3.6rem; margin-bottom: auto; }
-.toolkit__card--data .tool:first-child .tool__icon img { width: 2rem; height: 2rem; }
-.toolkit__card--data .tool:first-child .tool__name { font-size: 1.6rem; letter-spacing: -0.03em; margin-top: 2.5rem; }
-@media (max-width: 600px) {
-  .toolkit__card--data .toolkit__tools { grid-template-columns: repeat(2, 1fr); }
+.exp-row__image--placeholder span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.05;
+  color: var(--text-primary);
+}
+
+.tool__fallback svg { width: 1.35rem; height: 1.35rem; }
+.toolkit__stats dt { white-space: nowrap; }
+
+/* About: quick facts under the intro */
+.about__facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.1rem 2rem;
+  margin-top: 2.2rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--border);
+  max-width: 34rem;
+}
+.about__facts dt {
+  font-size: 0.64rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+.about__facts dd { margin-top: 0.3rem; font-size: 0.92rem; color: var(--text-primary); }
+@media (max-width: 1000px) {
+  .toolkit__card--span-1 .toolkit__tools { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}
+
+/* Award without a photo: violet gradient with a big serif mark */
+.project-section__bg--placeholder {
+  display: grid;
+  place-items: center end;
+  padding-right: 8%;
+  background:
+    radial-gradient(90% 120% at 100% 0%, hsla(252, 85%, 58%, 0.55), transparent 60%),
+    linear-gradient(135deg, hsl(240, 5%, 9%), hsl(252, 35%, 14%));
+}
+.project-section__bg--placeholder span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(6rem, 18vw, 16rem);
+  line-height: 1;
+  color: hsla(40, 20%, 95%, 0.14);
+}
+
+/* Hero: prominent Analytics Portfolio button under the tagline */
+.hero__analyst {
+  position: absolute;
+  top: calc(var(--navbar-height) + 7.2rem);
+  left: var(--container-pad);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.7rem 0.8rem 0.7rem 1.1rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, hsl(252, 86%, 62%), hsl(262, 80%, 52%));
+  color: #fff;
+  box-shadow: 0 12px 36px -10px hsla(252, 90%, 55%, 0.8), inset 0 1px 0 hsla(0, 0%, 100%, 0.25);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+.hero__analyst:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 44px -10px hsla(252, 90%, 60%, 0.95), inset 0 1px 0 hsla(0, 0%, 100%, 0.3);
+}
+.hero__analyst-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 0 hsla(0, 0%, 100%, 0.7);
+  animation: analystPulse 2s ease-out infinite;
+}
+@keyframes analystPulse {
+  0%   { box-shadow: 0 0 0 0 hsla(0, 0%, 100%, 0.7); }
+  70%  { box-shadow: 0 0 0 10px hsla(0, 0%, 100%, 0); }
+  100% { box-shadow: 0 0 0 0 hsla(0, 0%, 100%, 0); }
+}
+.hero__analyst-text { display: grid; line-height: 1.2; }
+.hero__analyst-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+.hero__analyst-title { font-size: 0.98rem; font-weight: 600; letter-spacing: -0.01em; }
+.hero__analyst-arrow {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: hsla(0, 0%, 100%, 0.18);
+  font-size: 1rem;
+  transition: transform var(--transition-base), background var(--transition-base);
+}
+.hero__analyst:hover .hero__analyst-arrow { transform: rotate(45deg); background: hsla(0, 0%, 100%, 0.3); }
+
+@media (max-width: 900px) {
+  .hero__analyst { position: static; grid-row: 2; justify-self: start; }
+  .hero__portrait { grid-row: 3; }
+  .hero__name { grid-row: 4; }
+  .hero__bar { grid-row: 5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero__analyst-dot { animation: none; }
+}
+
+/* Toolkit: masonry columns so cards of different heights pack without gaps */
+.toolkit__grid {
+  display: block;
+  columns: 2;
+  column-gap: 1rem;
+}
+.toolkit__card,
+.toolkit__card--span-2,
+.toolkit__card--span-3 {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+  grid-column: auto;
+}
+.toolkit__card .toolkit__tools,
+.toolkit__card--span-1 .toolkit__tools,
+.toolkit__card--span-3 .toolkit__tools {
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+}
+@media (max-width: 1000px) {
+  .toolkit__grid { columns: 1; }
 }

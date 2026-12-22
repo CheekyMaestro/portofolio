@@ -16,16 +16,25 @@ export function renderHero() {
       </div>
 
       <p class="hero__tagline reveal stagger-1">
-        Data &amp; AI enthusiast, turning raw data into insight<br />
-        through <em class="serif-em">analysis and machine learning</em>.
+        Informatics student at ITS building full-stack, data<br />
+        and AI products that <em class="serif-em">turn data into decisions</em>.
       </p>
+
+      <a href="https://arifathan-analyst.vercel.app/" target="_blank" rel="noopener noreferrer" class="hero__analyst reveal stagger-2" id="hero-cta-analyst">
+        <span class="hero__analyst-dot" aria-hidden="true"></span>
+        <span class="hero__analyst-text">
+          <span class="hero__analyst-label">Looking for a data analyst?</span>
+          <span class="hero__analyst-title">View my Analytics Portfolio</span>
+        </span>
+        <span class="hero__analyst-arrow" aria-hidden="true">↗</span>
+      </a>
 
       <span class="hero__index" aria-hidden="true">(00)</span>
 
       <figure class="hero__portrait reveal stagger-2">
         <img
           src="/images/portait.png"
-          alt="Muhammad Ari Fathan Mahardika — Data & AI Enthusiast"
+          alt="Muhammad Ari Fathan Mahardika — Full-Stack AI Engineer"
           class="hero__image"
           loading="eager"
         />
@@ -37,7 +46,7 @@ export function renderHero() {
       </h1>
 
       <div class="hero__bar reveal stagger-4">
-        <span class="hero__role"><span class="hero__arrow">→</span> Data &amp; AI Enthusiast</span>
+        <span class="hero__role"><span class="hero__arrow">→</span> Full-Stack AI Engineer</span>
         <nav class="hero__socials" aria-label="Social links">
           <a href="https://github.com/CheekyMaestro" target="_blank" rel="noopener noreferrer">GitHub</a>
           <span>/</span>
@@ -47,7 +56,6 @@ export function renderHero() {
         </nav>
         <div class="hero__buttons">
           <a href="#/projects" id="hero-cta-projects">Projects</a>
-          <a href="https://arifathan-analyst.vercel.app/" target="_blank" rel="noopener noreferrer" id="hero-cta-analyst">Analytics Portfolio ↗</a>
           <a href="#/contact" id="hero-cta-contact">Contact</a>
         </div>
       </div>
