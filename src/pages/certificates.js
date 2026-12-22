@@ -13,7 +13,7 @@ export function renderCertificatesPage() {
       <div class="container">
         <div class="section-header reveal">
           <span class="section-header__label">Certificates</span>
-          <h1 class="section-header__title">Certifications & Achievements</h1>
+          <h1 class="section-header__title">Certifications &amp; <em>Achievements</em></h1>
           <p class="section-header__subtitle">Proof of continuous learning and professional skill validation.</p>
         </div>
       </div>

@@ -9,7 +9,7 @@ export function renderContactPage() {
       <div class="container">
         <div class="section-header reveal">
           <span class="section-header__label">Contact</span>
-          <h1 class="section-header__title">Let's Work Together</h1>
+          <h1 class="section-header__title">Let's Work <em>Together</em></h1>
           <p class="section-header__subtitle">Have an exciting idea or want to discuss? I'm always open to new opportunities.</p>
         </div>
       </div>

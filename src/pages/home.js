@@ -1,10 +1,10 @@
 /**
- * Home Page
+ * Home Page — hero, about (formerly its own page, now with companies), featured work, CTA
  */
 import { renderHero } from '../components/hero.js';
-import { renderFeaturedCard } from '../components/project-card.js';
+import { renderAboutSection, initAboutSection } from '../components/about-section.js';
+import { renderFeaturedList, initFeaturedList } from '../components/project-card.js';
 import { renderCTA } from '../components/cta.js';
-import { renderCompanies } from '../components/companies.js';
 import { projects } from '../data/projects.js';
 
 export function renderHomePage() {
@@ -13,19 +13,17 @@ export function renderHomePage() {
   const html = `
     ${renderHero()}
 
-    ${renderCompanies()}
+    ${renderAboutSection()}
 
     <section class="home__featured page-section" id="home-featured">
       <div class="container">
         <div class="home__featured-intro reveal">
-          <h2 class="home__featured-title">FEATURED PROJECTS</h2>
-          <p class="home__featured-desc">These selected projects reflect my passion for blending strategy with creativity — solving real problems through thoughtful design and impactful data solutions.</p>
+          <span class="eyebrow">Featured projects</span>
+          <span class="eyebrow eyebrow--muted">Selected work</span>
         </div>
-        <div class="home__featured-grid">
-          ${featuredProjects.map((p) => renderFeaturedCard(p)).join('')}
-        </div>
-        <div style="text-align: center; margin-top: var(--space-2xl);">
-          <a href="#/projects" class="btn btn--outline reveal" id="home-view-all">View All Projects →</a>
+        ${renderFeaturedList(featuredProjects)}
+        <div class="home__featured-more">
+          <a href="#/projects" class="link-arrow reveal" id="home-view-all">View all projects <span>→</span></a>
         </div>
       </div>
     </section>
@@ -33,5 +31,11 @@ export function renderHomePage() {
     ${renderCTA()}
   `;
 
-  return { html };
+  return {
+    html,
+    init: () => {
+      initAboutSection();
+      initFeaturedList(featuredProjects);
+    },
+  };
 }

@@ -1,10 +1,9 @@
 /**
- * Navbar Component — Floating pill navbar with scroll-aware behavior
+ * Navbar Component — Minimal top bar with scroll-aware behavior
  */
 
 const NAV_LINKS = [
   { label: 'Home', hash: '#/' },
-  { label: 'About', hash: '#/about' },
   { label: 'Projects', hash: '#/projects' },
   { label: 'Experience', hash: '#/experience' },
   { label: 'Awards', hash: '#/awards' },
@@ -19,7 +18,7 @@ export function renderNavbar() {
   container.innerHTML = `
     <nav class="navbar" id="navbar">
       <div class="navbar__inner">
-        <a class="navbar__logo" href="#/">P<span>ortofolio.</span></a>
+        <a class="navbar__logo" href="#/">Ari <em>Fathan</em><span class="navbar__logo-dot">.</span></a>
         <div class="navbar__links">
           ${NAV_LINKS.map(
             (link) =>
@@ -57,6 +56,7 @@ function initNavbarBehavior() {
     if (!ticking) {
       window.requestAnimationFrame(() => {
         const currentScrollY = window.scrollY;
+        navbar.classList.toggle('navbar--scrolled', currentScrollY > 40);
         
         if (currentScrollY > lastScrollY && currentScrollY > 100) {
           navbar.classList.add('navbar--hidden');

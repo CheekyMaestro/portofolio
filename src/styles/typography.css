@@ -2,13 +2,20 @@
    TYPOGRAPHY SYSTEM
    ============================================ */
 
-/* === Headings — Space Grotesk === */
+/* === Headings — Inter, with Instrument Serif italics for <em> === */
 h1, h2, h3, h4, h5, h6,
 .heading {
-  font-family: 'Space Grotesk', 'Inter', sans-serif;
-  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
   color: var(--text-primary);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
+}
+
+h1 em, h2 em, h3 em, .serif, .serif-em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
 }
 
 /* === Fluid Type Scale === */

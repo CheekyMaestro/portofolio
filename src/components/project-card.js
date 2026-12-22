@@ -36,6 +36,84 @@ export function renderFeaturedCard(project) {
 
 
 /**
+ * Featured List — Ember-style index of projects for the home page.
+ * Big project names on the left, a sticky preview on the right that swaps
+ * to the hovered project's image. On small screens each row shows its own
+ * thumbnail instead.
+ */
+function projectLink(project) {
+  const hasDemo = project.links.demo && project.links.demo !== '#';
+  const hasDeck = project.links.deck && project.links.deck !== '#';
+  return hasDemo ? project.links.demo : hasDeck ? project.links.deck : '#/projects';
+}
+
+export function renderFeaturedList(list) {
+  if (!list.length) return '';
+
+  const rows = list
+    .map((project, i) => {
+      const href = projectLink(project);
+      const external = href.startsWith('http');
+      const name = project.title.split(' — ')[0];
+      return `
+      <li class="work-row reveal" data-index="${i}">
+        <a href="${href}" ${external ? 'target="_blank" rel="noopener noreferrer"' : ''} class="work-row__link" id="featured-${project.id}">
+          <img class="work-row__thumb" src="${project.image}" alt="" loading="lazy" />
+          <span class="work-row__name">${name}</span>
+          <span class="work-row__meta">${project.tags[0]}</span>
+        </a>
+      </li>`;
+    })
+    .join('');
+
+  const previews = list
+    .map(
+      (project, i) => `
+      <img class="work-preview__img ${i === 0 ? 'is-active' : ''}" data-index="${i}" src="${project.image}" alt="${project.title}" loading="lazy" />`
+    )
+    .join('');
+
+  const first = list[0];
+
+  return `
+    <div class="work">
+      <ol class="work__list">${rows}</ol>
+      <div class="work-preview" aria-hidden="true">
+        <div class="work-preview__head">
+          <span class="work-preview__tag">${first.tags[0]}</span>
+          <span>Preview</span>
+        </div>
+        <div class="work-preview__frame">${previews}</div>
+        <p class="work-preview__desc">${first.shortDescription || first.description}</p>
+      </div>
+    </div>
+  `;
+}
+
+export function initFeaturedList(list) {
+  const rows = document.querySelectorAll('.work-row');
+  const imgs = document.querySelectorAll('.work-preview__img');
+  const tag = document.querySelector('.work-preview__tag');
+  const desc = document.querySelector('.work-preview__desc');
+  if (!rows.length) return;
+
+  const activate = (i) => {
+    rows.forEach((r) => r.classList.toggle('is-active', r.dataset.index === String(i)));
+    imgs.forEach((img) => img.classList.toggle('is-active', img.dataset.index === String(i)));
+    const p = list[i];
+    if (p && tag) tag.textContent = p.tags[0];
+    if (p && desc) desc.textContent = p.shortDescription || p.description;
+  };
+
+  rows.forEach((row) => {
+    row.addEventListener('mouseenter', () => activate(Number(row.dataset.index)));
+    row.addEventListener('focusin', () => activate(Number(row.dataset.index)));
+  });
+  activate(0);
+}
+
+
+/**
  * Award Section — Full-width cinematic card for Awards page (no links)
  */
 export function renderAwardSection(award, index) {

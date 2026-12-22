@@ -15,7 +15,7 @@ export function renderProjectsPage() {
       <div class="container">
         <div class="section-header reveal" style="text-align: center; margin: 0 auto;">
           <span class="section-header__label">My Projects</span>
-          <h1 class="section-header__title">Featured Projects</h1>
+          <h1 class="section-header__title">Featured <em>Projects</em></h1>
           <p class="section-header__subtitle" style="margin: var(--space-md) auto 0;">Where data meets real-world impact. Every project tells its own story.</p>
         </div>
       </div>

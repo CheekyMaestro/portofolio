@@ -9,7 +9,6 @@ import { refreshScrollReveal } from './utils/scroll-reveal.js';
 
 // Import pages
 import { renderHomePage } from './pages/home.js';
-import { renderAboutPage } from './pages/about.js';
 import { renderProjectsPage } from './pages/projects.js';
 import { renderExperiencePage } from './pages/experience.js';
 import { renderCertificatesPage } from './pages/certificates.js';
@@ -18,7 +17,18 @@ import { renderAwardsPage } from './pages/awards.js';
 
 // Register routes
 registerRoute('#/', renderHomePage);
-registerRoute('#/about', renderAboutPage);
+// The About page now lives on the home page; old #/about links land there.
+registerRoute('#/about', () => {
+  const page = renderHomePage();
+  return {
+    html: page.html,
+    init: () => {
+      const cleanup = page.init?.();
+      setTimeout(() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' }), 50);
+      return cleanup;
+    },
+  };
+});
 registerRoute('#/projects', renderProjectsPage);
 registerRoute('#/experience', renderExperiencePage);
 registerRoute('#/awards', renderAwardsPage);

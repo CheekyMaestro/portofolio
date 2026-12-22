@@ -31,7 +31,7 @@
 }
 
 .navbar__logo {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 700;
   font-size: 1.25rem;
   color: var(--accent);
@@ -124,7 +124,7 @@
 }
 
 .navbar__mobile-link {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 2rem;
   font-weight: 600;
   color: var(--text-secondary);
@@ -147,126 +147,7 @@
 }
 
 
-/* ========== HERO ========== */
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-  padding: var(--space-5xl) 0 var(--space-4xl);
-}
-
-.hero__inner {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: var(--space-3xl);
-  position: relative;
-  z-index: var(--z-base);
-}
-
-.hero__content {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-lg);
-}
-
-.hero__greeting {
-  font-size: 1.125rem;
-  color: var(--accent);
-  font-weight: 500;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.hero__name {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(3rem, 7vw, 5.5rem);
-  font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: -0.03em;
-  color: var(--text-primary);
-}
-
-.hero__name .accent {
-  color: var(--accent);
-  display: block;
-}
-
-.hero__title {
-  font-size: clamp(1.125rem, 2vw, 1.5rem);
-  color: var(--text-secondary);
-  font-weight: 400;
-  max-width: 500px;
-}
-
-.hero__buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-md);
-  margin-top: var(--space-md);
-}
-
-.hero__image-wrapper {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.hero__image {
-  width: 100%;
-  max-width: 420px;
-  border-radius: var(--radius-xl);
-  object-fit: cover;
-  aspect-ratio: 3 / 4;
-  border: 2px solid var(--border);
-  position: relative;
-  z-index: 2;
-  transition: transform var(--transition-slow), border-color var(--transition-slow);
-}
-
-.hero__image:hover {
-  transform: scale(1.02);
-  border-color: var(--accent-glow);
-}
-
-.hero__image-glow {
-  position: absolute;
-  width: 300px;
-  height: 300px;
-  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
-  border-radius: 50%;
-  z-index: 1;
-  filter: blur(60px);
-  animation: pulseGlow 4s ease-in-out infinite;
-}
-
-@media (max-width: 768px) {
-  .hero__inner {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .hero__image-wrapper {
-    order: -1;
-  }
-
-  .hero__image {
-    max-width: 280px;
-  }
-
-  .hero__buttons {
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .hero__title {
-    margin: 0 auto;
-  }
-}
-
+/* Hero styles live in theme.css */
 
 /* ========== BUTTONS ========== */
 .btn {
@@ -336,7 +217,7 @@
 }
 
 .section-header__title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 700;
   color: var(--text-primary);
@@ -420,7 +301,7 @@
 }
 
 .project-section__title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(2rem, 4vw, 3.5rem);
   font-weight: 700;
   line-height: 1.05;
@@ -512,7 +393,7 @@
 }
 
 .featured-card__title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.375rem;
   font-weight: 700;
   margin-bottom: var(--space-xs);
@@ -595,7 +476,7 @@
 }
 
 .cert-card__title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.125rem;
   font-weight: 700;
   margin-bottom: var(--space-xs);
@@ -634,7 +515,7 @@
   padding: var(--space-lg) var(--space-xl);
   background: var(--bg-secondary);
   color: var(--text-primary);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.0625rem;
   font-weight: 600;
   text-align: left;
@@ -758,7 +639,7 @@
 }
 
 .timeline__role {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--text-primary);
@@ -907,7 +788,7 @@
 }
 
 .exp-row__role {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--text-primary);
@@ -1059,7 +940,7 @@
 }
 
 .cta__title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 700;
   margin-bottom: var(--space-md);

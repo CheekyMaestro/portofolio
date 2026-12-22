@@ -12,7 +12,7 @@ export function renderExperiencePage() {
       <div class="container">
         <div class="section-header reveal">
           <span class="section-header__label">Experience</span>
-          <h1 class="section-header__title">Professional Journey</h1>
+          <h1 class="section-header__title">Professional <em>Journey</em></h1>
           <p class="section-header__subtitle">Every experience shapes my skills and perspective in turning data into value.</p>
         </div>
       </div>
