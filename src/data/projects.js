@@ -16,6 +16,18 @@ export const projects = [
     featured: true,
   },
   {
+    id: 'spklu-router',
+    title: 'SPKLU Router — EV Charging Route Planner (in collaboration with PLN)',
+    shortDescription: 'Graph-based route planner across 861 PLN EV charging stations in Indonesia.',
+    tags: ['PLN Collaboration', 'Neo4j', 'Graph Data Science', 'Route Optimization', 'EV'],
+    description: 'A route planner for electric vehicles, built in collaboration with PLN, covering 861 SPKLU (public EV charging stations) across 34 provinces in Indonesia. Built on a Neo4j graph with 115,480 relations, it plans trips around each car’s range (42 EV models), comparing fewest charging stops (GDS BFS), shortest distance (Dijkstra) and Cypher shortestPath, with real-road distance checks via OSRM.',
+    image: '/images/projects/spklu-router.jpg',
+    links: {
+      demo: '#',
+    },
+    featured: false,
+  },
+  {
     id: 'hr-analytics-mining',
     title: 'HR Analytics — Mining Site Operations Dashboard & Data Quality Pipeline',
     tags: ['People Analytics', 'Next.js 16', 'PostgreSQL', 'Drizzle ORM', 'Tailwind CSS'],
