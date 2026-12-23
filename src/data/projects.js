@@ -65,7 +65,7 @@ export const projects = [
     description: 'A route planner for electric vehicles, built in collaboration with PLN, covering 861 SPKLU (public EV charging stations) across 34 provinces in Indonesia. Built on a Neo4j graph with 115,480 relations, it plans trips around each car’s range (42 EV models), comparing fewest charging stops (GDS BFS), shortest distance (Dijkstra) and Cypher shortestPath, with real-road distance checks via OSRM.',
     image: '/images/projects/spklu-router.jpg',
     links: {
-      demo: '#',
+      demo: 'https://spklu-router.vercel.app/demo/app.html#route',
     },
     featured: false,
   },
