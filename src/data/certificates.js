@@ -98,4 +98,13 @@ export const certificates = [
     image: '/images/certificates/Data Engineer Project Based Internships.png',
     credentialUrl: '#',
   },
+  {
+    id: 'cert-10',
+    title: 'Introducing SAP ABAP Platform Fundamentals',
+    issuer: 'SAP Learning',
+    date: 'Dec 2026',
+    tag: 'SAP & Enterprise',
+    image: '/images/certificates/sap-abap.png',
+    credentialUrl: 'https://badger.learning.sap.com/verify/xupev-dipub-kalim-vohof-gidyb',
+  },
 ];
