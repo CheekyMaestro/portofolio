@@ -1,5 +1,14 @@
 export const certificates = [
   {
+    id: 'cert-10',
+    title: 'Introducing SAP ABAP Platform Fundamentals',
+    issuer: 'SAP Learning',
+    date: 'Dec 2026',
+    tag: 'SAP & Enterprise',
+    image: '/images/certificates/sap-abap.png',
+    credentialUrl: 'https://badger.learning.sap.com/verify/xupev-dipub-kalim-vohof-gidyb',
+  },
+  {
     id: 'cert-ibm-genai-apps',
     title: 'Develop Generative AI Applications: Get Started',
     issuer: 'IBM × Coursera',
@@ -97,14 +106,5 @@ export const certificates = [
     tag: 'Data Engineering',
     image: '/images/certificates/Data Engineer Project Based Internships.png',
     credentialUrl: '#',
-  },
-  {
-    id: 'cert-10',
-    title: 'Introducing SAP ABAP Platform Fundamentals',
-    issuer: 'SAP Learning',
-    date: 'Dec 2026',
-    tag: 'SAP & Enterprise',
-    image: '/images/certificates/sap-abap.png',
-    credentialUrl: 'https://badger.learning.sap.com/verify/xupev-dipub-kalim-vohof-gidyb',
   },
 ];
