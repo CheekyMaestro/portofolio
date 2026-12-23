@@ -1,5 +1,14 @@
 export const certificates = [
   {
+    id: 'cert-ibm-genai-apps',
+    title: 'Develop Generative AI Applications: Get Started',
+    issuer: 'IBM × Coursera',
+    date: 'Dec 2026',
+    tag: 'Generative AI',
+    image: '/images/certificates/ibm-genai-apps.png',
+    credentialUrl: 'https://coursera.org/verify/1ZRVJ88JA5TJ',
+  },
+  {
     id: 'cert-sap-joule-studio',
     title: 'Introducing Joule Studio',
     issuer: 'SAP Learning',
