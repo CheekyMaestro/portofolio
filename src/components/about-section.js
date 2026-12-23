@@ -108,7 +108,7 @@ export function renderAboutSection() {
       </div>
 
       <div class="about__companies">
-        ${renderCompanies({ label: 'In good company' })}
+        ${renderCompanies({ label: 'In collaboration with' })}
       </div>
 
       <div class="container">
