@@ -17,6 +17,7 @@ export const projects = [
   },
   {
     id: 'cobest',
+    collab: 'IIM Lab',
     title: 'CoBEST — Cocoa Blockchain Traceability',
     shortDescription: 'Full-stack intern: Next.js portal and Go SSO/RBAC service behind Kong, anchored on Ethereum.',
     tags: ['Full-Stack', 'Next.js', 'Go', 'Kong', 'Solidity'],
@@ -29,6 +30,7 @@ export const projects = [
   },
   {
     id: 'trace',
+    collab: 'Chandra Asri',
     title: 'TRACE — Manufacturing Knowledge Hub',
     shortDescription: 'RAG maintenance assistant for Chandra Asri (CALIBER 2026): 84.6% accuracy@3, 0 hallucinated citations.',
     tags: ['AI Engineer', 'RAG', 'FastAPI', 'Next.js', 'pgvector'],
@@ -42,6 +44,7 @@ export const projects = [
   },
   {
     id: 'jagapilar',
+    collab: 'Psikologi UNAIR',
     title: 'JAGAPILAR',
     shortDescription: 'Child-assessment platform with a Gemini psychoeducation chatbot for Universitas Airlangga.',
     tags: ['AI Engineer', 'Next.js', 'FastAPI', 'Gemini', 'PostgreSQL'],

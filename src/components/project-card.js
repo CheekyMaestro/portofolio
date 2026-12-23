@@ -59,7 +59,7 @@ export function renderFeaturedList(list) {
       <li class="work-row reveal" data-index="${i}">
         <a href="${href}" ${external ? 'target="_blank" rel="noopener noreferrer"' : ''} class="work-row__link" id="featured-${project.id}">
           <img class="work-row__thumb" src="${project.image}" alt="" loading="lazy" />
-          <span class="work-row__name">${name}</span>
+          <span class="work-row__name">${name}${project.collab ? ` <span class="work-row__ft">ft. ${project.collab}</span>` : ''}</span>
           <span class="work-row__meta">${project.tags[0]}</span>
         </a>
       </li>`;
@@ -164,7 +164,7 @@ export function renderProjectSection(project, index) {
       <div class="project-section__overlay"></div>
       <div class="project-section__content container">
         <div class="project-section__tags">${tagsHTML}</div>
-        <h2 class="project-section__title">${project.title}</h2>
+        <h2 class="project-section__title">${project.title}${project.collab ? ` <span class="project-section__ft">ft. ${project.collab}</span>` : ''}</h2>
         <p class="project-section__desc">${project.description}</p>
         <div class="project-section__actions">
           ${project.links.demo && project.links.demo !== '#' ? `<a href="${project.links.demo}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" id="demo-${project.id}">View Demo →</a>` : ''}

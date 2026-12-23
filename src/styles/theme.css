@@ -869,3 +869,17 @@ body {
 @media (max-width: 1000px) {
   .toolkit__grid { columns: 1; }
 }
+
+/* "ft. partner" label after a project name */
+.work-row__ft,
+.project-section__ft {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--accent-hover);
+  white-space: nowrap;
+}
+.work-row__ft { font-size: 0.5em; margin-left: 0.25em; opacity: 0.75; transition: opacity var(--transition-base); }
+.work-row.is-active .work-row__ft { opacity: 1; }
+.project-section__ft { font-size: 0.6em; }
